@@ -1,16 +1,17 @@
 # 迷你世界 Wiki  
 欢迎来到迷你世界 wiki !  
 
-- [游戏脚本](#game-script)
-- [游戏机制](#game-mechanism)
+- [游戏脚本](#游戏脚本)
+- [游戏机制](#游戏机制)
 ***
 
-<span id="game-script"></span>
 ## 游戏脚本
   
 | 基础 |
 | :-: |
 | [与标准 lua 对比]() |
+| [探索环境]() |
+| [优化环境]() |
 ***
 
 <span id="game-mechanism"></span>
