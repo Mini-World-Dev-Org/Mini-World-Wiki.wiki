@@ -9,23 +9,25 @@
 ***
 
 ## 约定
-[游戏机制](#游戏机制)中的内容大多会涉及相关脚本 API 。  
-> 你可以跳过它们，它们只是为了完善定义和方便脚本开发者。  
-> 而且仅仅只是展示了使用方式，具体内容请暂时在[假 wiki](https://developers.mini1.cn/wiki/) 中搜索关键字找到条目 。  
+
+你必须以不带 `\` 结尾的网址访问本 Wiki ，否则文档可能无法正常阅读。  
+本 Wiki 中的链接尽量满足这一点，如果发现有问题将网址结尾的 `\` 去掉即可。  
 
 各 wiki 页面中大多会提前约定一些定义。  
 > 你也可以暂时跳过它们，在遇到它们时再回来阅读定义，这在一定程度上能更容易理解。  
 > wiki 页面中会引用其它文档中的定义，通常来自于所属部分的基本内容。  
 > 例如[防御]中就引用了[战斗系统]中的定义。  
-***
 
+[游戏机制](#游戏机制)中的内容大多会涉及相关脚本 API 。  
+> 你可以跳过它们，它们只是为了完善定义和方便脚本开发者。  
+> 而且仅仅只是展示了使用方式，具体内容请暂时在[假 wiki](https://developers.mini1.cn/wiki/) 中搜索关键字找到条目 。  
 ## 游戏脚本
 
-| *[游戏脚本基础](./script/)* |
+| *[游戏脚本基础](./script)* |
 | :-: |
-| [脚本与标准 lua 的差异](./script-difference/) |
-| [脚本环境](./script-environment/) |
-| [优化脚本环境](./script-optimizeEnvironment/) |
+| [脚本与标准 lua 的差异](./script-difference) |
+| [脚本环境](./script-environment) |
+| [优化脚本环境](./script-optimizeEnvironment) |
 
 ***
 
@@ -35,10 +37,10 @@
 | :-: | :-: |
 | | [防御] |
 
-[战斗系统]: ./mechanism-combat/
-[防御]: ./mechanism-combat-defense/
-[游戏帧]: ./mechanism-tick/
+[战斗系统]: ./mechanism-combat
+[防御]: ./mechanism-combat-defense
+[游戏帧]: ./mechanism-tick
 
 ***
 
-最后更新: `2022/12/20`
+最后更新: `2023/1/2`

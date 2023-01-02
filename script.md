@@ -8,10 +8,10 @@
 ## 使用脚本
 如果你还没有使用过迷你世界脚本的话，参见[假 wiki](https://developers.mini1.cn/wiki/)，这里不再赘述。  
 
-## [脚本与标准 lua 的差异](./script-difference/)
-## [脚本环境](./script-environment/)
-## [优化脚本环境](./script-optimizeEnvironment/)
+## [脚本与标准 lua 的差异](./script-difference)
+## [脚本环境](./script-environment)
+## [优化脚本环境](./script-optimizeEnvironment)
 
 ***
 
-最后更新: `2022/12/20`
+最后更新: `2022/1/2`
